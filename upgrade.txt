@@ -1,0 +1,8 @@
+Para próxima sprint:
+
+
+-Criar uma sepação nas tabelas(Clientes/Médicos)
+-Deixar as opções mais robustas(Diminuir as chances de erro, fazendo o programa repetir até obter uma resposta coesa)
+-Adição de novas classes(Voluntarios, doadores, beneficiados)
+-Atualização de confirmação de dados(Talvez utilizar de Regex para extração melhor de dados como celular, email, cep e cpf)
+-Adição de APIs.
